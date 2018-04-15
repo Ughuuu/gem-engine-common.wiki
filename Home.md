@@ -1,4 +1,4 @@
-gem-engine-common contains some base parts on top of which gem-engine is built.
+gem-engine-common contains base classes of systems and components and classes that manages and creates them.
 
-Contained here are the following:
 [Systems](https://github.com/Ughuuu/gem-engine-common/wiki/Systems)
+[Components](https://github.com/Ughuuu/gem-engine-common/wiki/Components)
