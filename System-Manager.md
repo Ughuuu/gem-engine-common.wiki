@@ -1,0 +1,1 @@
+This class handles creation and injection of systems. Just give it your system class type and call instantiateSystems and then your system will be up and running.
