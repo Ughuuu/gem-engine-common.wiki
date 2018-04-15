@@ -1,1 +1,1 @@
-Base System is the base class of all systems. Simply make a class that extends this class, add it to the system manager and you make system manager instantiate it.
+Base System is the base class of all systems. Simply make a class that extends this class, add it to the system manager and then you can make system manager instantiate it.
